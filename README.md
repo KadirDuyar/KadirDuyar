@@ -1,6 +1,6 @@
 <!-- 1. HAREKETLİ DALGA & PARILTI EFEKTLİ ÜST BANNER (XML HATASI GİDERİLDİ) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:19002E,70:002B36,100:00FF41&height=210&section=header&text=root%40kasirga%3A~%23&fontSize=46&fontColor=00FF41&animation=twinkling&fontAlignY=38&desc=Low-Level%20Systems%20%7C%20Red%20%2B%20Blue%20Team%20%7C%20Embedded%20Security&descAlignY=62&descSize=16&descColor=00F0FF" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:19002E,70:002B36,100:00FF41&height=210&section=header&text=root%40kadir%3A~%23&fontSize=46&fontColor=00FF41&animation=twinkling&fontAlignY=38&desc=Low-Level%20Systems%20%7C%20Red%20%2B%20Blue%20Team%20%7C%20Embedded%20Security&descAlignY=62&descSize=16&descColor=00F0FF" />
 </div>
 
 <!-- 2. HAREKETLİ DAKTİLO TERMİNAL AKIŞI (GENİŞLİK AYARLANDI) -->
